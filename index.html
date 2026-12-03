@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#faf7f0" />
+<meta name="format-detection" content="telephone=no" />
+<title>Merit &amp; Matter — Swathi Vudum, Advocate · High Court</title>
+<meta name="description" content="Tirupati-based advocate with 10+ years' experience across Criminal, Civil, Family, Corporate, Labour & Arbitration. Gold Medalist in Law." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Prata&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23081230' stroke='%23c9a45c' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='34' fill='%23c9a45c'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress"></div><div id="spot"></div><div id="cursor"></div>
+
+<!-- PRELOADER -->
+<div id="loader" aria-hidden="true">
+  <svg viewBox="0 0 128 128">
+    <circle class="ring" cx="64" cy="64" r="62" fill="none" stroke="#c9a45c" stroke-width="1"/>
+    <use class="mono" href="#sealMark" x="16" y="16" width="96" height="96"/>
+  </svg>
+</div>
+
+<!-- reusable logo symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#94733a"/><stop offset=".45" stop-color="#ecd49a"/><stop offset="1" stop-color="#b08d45"/>
+    </linearGradient>
+    <symbol id="sealMark" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="49" fill="#081230"/>
+      <circle cx="50" cy="50" r="45" fill="none" stroke="url(#g)" stroke-width="1.6"/>
+      <!-- M -->
+      <path d="M27 27 H37 L50 49 L63 27 H73 V30 H70 V60 H66 V36 L52 60 H48 L34 36 V60 H30 V30 H27 Z" fill="#f7f2e8"/>
+      <!-- scale strings -->
+      <path d="M32 31 L24 66 M32 31 L40 66 M68 31 L60 66 M68 31 L76 66" stroke="url(#g)" stroke-width="1.3"/>
+      <!-- pans -->
+      <path d="M20.5 66 Q32 74 43.5 66 Z M56.5 66 Q68 74 79.5 66 Z" fill="url(#g)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="bci" role="dialog" aria-modal="true" aria-labelledby="bciT">
+  <div class="box">
+    <h3 id="bciT">Disclaimer</h3>
+    <p>As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise in any manner.</p>
+    <p>By clicking “I Agree”, you confirm that you are seeking information about Advocate Swathi Vudum of your own accord, and that there has been no advertisement, solicitation, invitation or inducement of any kind.</p>
+    <p>Information on this website is provided for general information only and does not constitute legal advice or create an advocate–client relationship.</p>
+    <div class="row"><button id="bciOk">I Agree</button><button class="alt" id="bciNo">Leave site</button></div>
+  </div>
+</div>
+<!-- HEADER -->
+<header id="siteHeader">
+  <a href="index.html" class="brand" aria-label="Merit &amp; Matter Home">
+    <svg class="seal"><use href="#sealMark"/></svg>
+    <span class="brand-text">
+      <span class="brand-name">MERIT <i class="amp">&amp;</i> MATTER</span>
+      <span class="brand-sub"><b>Swathi Vudum</b> · Advocate</span>
+    </span>
+  </a>
+  <nav class="main">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="experience.html">Experience</a>
+    <a href="contact.html">Contact</a>
+    <a href="appointment.html" class="btn">Book Appointment <span class="arr">→</span></a>
+  </nav>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+
+<!-- MOBILE NAV -->
+<div id="mobileNav" role="dialog" aria-label="Navigation">
+  <button id="mobileClose" aria-label="Close menu">✕</button>
+  <a class="m active" href="index.html"><small>00</small>Home</a>
+  <a class="m" href="about.html"><small>01</small>About</a>
+  <a class="m" href="services.html"><small>02</small>Services</a>
+  <a class="m" href="experience.html"><small>03</small>Experience</a>
+  <a class="m" href="contact.html"><small>04</small>Contact</a>
+  <a href="appointment.html" class="btn" style="margin-top:34px;align-self:flex-start">Book Appointment <span class="arr">→</span></a>
+</div>
+
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-left lg">
+    <p class="lg-name rv in"><span class="nm">Swathi Vudum</span><span class="cred">BA · LLB · LLM <i>✦</i> Gold Medalist</span></p>
+    <div class="lg-rule rv in"><i></i><span class="gold-text">Advocate</span><i></i></div>
+    <h1 class="wordmark">
+      <span class="l"><span>MERIT <em class="gold-text">&amp;</em></span></span>
+      <span class="l"><span>MATTER</span></span>
+    </h1>
+    <div class="lg-rule small"><i></i><span>Advocates &amp; Legal Counsel</span><i></i></div>
+    <div class="diamond-rule"><i></i><b></b><i></i></div>
+    <p class="tagline">every matter has merit</p>
+    <div class="bar-wrap"><i></i><span class="navy-bar">Advocate <b>|</b> High Court</span><i></i></div>
+    <p class="hero-sub">LL.M Criminal Law, Gold Medalist. Clear counsel, precise drafting, and relentless courtroom advocacy in Tirupati and across Andhra Pradesh.</p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn btn-solid">Book a Consultation <span class="arr">→</span></a>
+      <a href="appointment.html" class="link-line">Book Appointment · IST</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="arch tilt" id="heroArch">
+      <div class="arch-frame"></div>
+      <div class="arch-inner">
+        <div class="fallback">M</div>
+        <img src="assets/swathi.jpg" alt="Advocate Swathi Vudum" onerror="this.remove()">
+      </div>
+      <!-- rotating seal -->
+      <svg class="spin-seal" viewBox="0 0 140 140" aria-hidden="true">
+        <circle cx="70" cy="70" r="69" fill="#081230" stroke="#c9a45c" stroke-width=".8"/>
+        <g class="rot">
+          <defs><path id="circ" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+          <text font-family="Manrope, sans-serif" font-size="8" letter-spacing="2.1" fill="#c9a45c">
+            <textPath href="#circ">MERIT &amp; MATTER · EVERY MATTER HAS MERIT · </textPath>
+          </text>
+        </g>
+        <use href="#sealMark" x="44" y="44" width="52" height="52"/>
+      </svg>
+      <div class="medal"><small>🏅 Gold Medalist</small><span>LL.M — Criminal Law</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><i></i>Scroll</div>
+</section>
+<!-- PILLARS -->
+<section class="pillars-sec">
+  <div class="diamond-rule wide"><i></i><b></b><i></i></div>
+  <div class="pillar-grid">
+    <div class="pillar rv">
+      <div class="p-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 6 6 15v4h36v-4L24 6zm0 4.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 21h5v14h-5zm11.5 0h5v14h-5zM33 21h5v14h-5zM7 37h34v3H7zm-2 4.5h38V44H5z"/></svg></div>
+      <h3>Litigation</h3><p>Criminal, civil, family and property matters before the High Court and lower courts.</p>
+    </div>
+    <div class="pillar rv d1">
+      <div class="p-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 12a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm-12 3a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm24 0a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zM24 26c6.6 0 11 3.6 11 8v4H13v-4c0-4.4 4.4-8 11-8zm-12.5 1.5c1 0 2 .1 2.8.4A9.6 9.6 0 0 0 10.8 34v4H4v-3.5c0-3.9 3.4-7 7.5-7zm25 0c4.1 0 7.5 3.1 7.5 7V38h-6.8v-4a9.6 9.6 0 0 0-3.5-6.1c.8-.3 1.8-.4 2.8-.4z"/></svg></div>
+      <h3>Advisory</h3><p>Clear, practical counsel on corporate, labour and compliance questions.</p>
+    </div>
+    <div class="pillar rv d2">
+      <div class="p-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 31c-2.6-2-4-5-4-8a10 10 0 0 1 20 0c0 3-1.4 6-4 8v3H18z"/><path d="M19 38h10M21 42h6M24 4v3M8 23H5M43 23h-3M12.7 11.7l-2.1-2.1M35.3 11.7l2.1-2.1"/></g></svg></div>
+      <h3>Solutions</h3><p>Arbitration, ADR and precise documentation that lead to workable outcomes.</p>
+    </div>
+  </div>
+</section>
+<!-- MARQUEE -->
+<div class="marquee patterned" aria-hidden="true">
+  <div class="track">
+    <span>Criminal Law</span><b>✦</b><span class="o">Civil &amp; Property</span><b>✦</b><span>Family Law</span><b>✦</b><span class="o">Corporate &amp; Labour</span><b>✦</b><span>Arbitration &amp; ADR</span><b>✦</b><span class="o">Documentation</span><b>✦</b>
+    <span>Criminal Law</span><b>✦</b><span class="o">Civil &amp; Property</span><b>✦</b><span>Family Law</span><b>✦</b><span class="o">Corporate &amp; Labour</span><b>✦</b><span>Arbitration &amp; ADR</span><b>✦</b><span class="o">Documentation</span><b>✦</b>
+  </div>
+</div>
+<section class="pad">
+  <div class="meet">
+    <div class="meet-photo rv">
+      <span class="frame"></span><span class="block"></span>
+      <img src="assets/swathi.jpg" alt="Advocate Swathi Vudum" loading="lazy">
+      <div class="meet-badge"><small>Enrolment</small><b>AP 2637/2014</b></div>
+    </div>
+    <div>
+      <div class="label rv">Meet the Advocate</div>
+      <h2 class="rv d1">Swathi <em class="gold-text">Vudum</em></h2>
+      <div class="creds-line rv d1">BA · LLB · LL.M &nbsp;✦&nbsp; Advocate, High Court</div>
+      <p class="bio rv d2">With over a decade of experience across Criminal, Civil, Family, Corporate, Labour and Arbitration, she brings clear guidance, meticulous drafting and strong courtroom advocacy to every matter, before the High Court and all lower courts across Andhra Pradesh.</p>
+      <blockquote class="rv d2">“Every matter has merit.”</blockquote>
+      <a href="about.html" class="btn btn-solid rv d3">Read Her Story <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+<section class="band patterned">
+  <div class="band-in">
+    <div class="rv"><div class="stat-num gold-text" data-count="10" data-suffix="+">10+</div><div class="stat-lab">Years Practice</div></div>
+    <div class="rv d1"><div class="stat-num gold-text">6</div><div class="stat-lab">Practice Areas</div></div>
+    <div class="rv d2"><div class="stat-num gold-text">HC</div><div class="stat-lab">High Court · AP</div></div>
+    <div class="rv d3"><div class="stat-num gold-text" data-count="4">4</div><div class="stat-lab">Languages</div></div>
+  </div>
+</section>
+<section class="pad">
+  <div class="teaser">
+    <a href="about.html" class="rv"><span class="big">01</span><small>About</small><h3>The Advocate</h3><p>LL.M Criminal Law gold medalist, enrolled with the AP Bar Council since 2014.</p><span class="link-line">Read more</span></a>
+    <a href="services.html" class="rv d1"><span class="big">02</span><small>Services</small><h3>Practice Areas</h3><p>Criminal, civil, family, corporate, labour, arbitration and documentation.</p><span class="link-line">Explore</span></a>
+    <a href="experience.html" class="rv d2"><span class="big">03</span><small>Experience</small><h3>Over a Decade</h3><p>Practising before the High Court and all lower courts across Andhra Pradesh.</p><span class="link-line">View</span></a>
+  </div>
+</section>
+<!-- VISION -->
+<section class="pad vision patterned">
+  <span class="qmark gold-text rv">“</span>
+  <blockquote class="rv d1">Committed to fighting for justice, resolving matters swiftly, and helping every client secure their <em class="gold-text">rights, property, and peace of mind.</em></blockquote>
+  <cite class="rv d2">Swathi Vudum · Merit &amp; Matter</cite>
+</section>
+<!-- CTA -->
+<div class="cta rv patterned">
+  <div>
+    <div class="label">Get in Touch</div>
+    <h2>Ready to discuss<br><em class="gold-text">your matter?</em></h2>
+    <p>Confidential consultations · Tirupati &amp; across Andhra Pradesh</p>
+  </div>
+  <a href="contact.html" class="btn">Book a Consultation <span class="arr">→</span></a>
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer class="patterned">
+  <div class="foot-big"><span>Merit</span> <em class="gold-text">&amp;</em> <span>Matter</span></div>
+  <p class="foot-tag">every matter has merit</p>
+  <div class="foot-row">
+    <a href="index.html" class="brand" aria-label="Merit &amp; Matter Home">
+      <svg class="seal"><use href="#sealMark"/></svg>
+      <span class="brand-text"><span class="brand-name">MERIT <i class="amp">&amp;</i> MATTER</span><span class="brand-sub">Swathi Vudum · Advocate</span></span>
+    </a>
+    <nav>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p>© <span id="year"></span> Merit &amp; Matter · Tirupati, Andhra Pradesh</p>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
