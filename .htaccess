@@ -1,5 +1,6 @@
 # /public_html/nirnaya/.htaccess
-Options -MultiViews
+DirectoryIndex index.html
+Options -MultiViews -Indexes
 RewriteEngine On
 RewriteBase /nirnaya/
 
