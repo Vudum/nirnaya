@@ -633,3 +633,27 @@
   .chip{font-weight:600}
   .navy-bar{font-weight:600}
   @media (max-width:600px){.page-hero h1{font-size:clamp(2rem,9.5vw,3rem)!important;letter-spacing:.02em!important;overflow-wrap:anywhere}}
+
+  /* ---------- v10: simpler pages ---------- */
+  .home-label{justify-content:center;margin:0 auto 56px}
+  .princ.one{display:block;max-width:1000px}
+  .svc-row{grid-template-columns:90px 1fr 1.2fr}
+  .svc-row h3,.svc-row p{min-width:0}
+  #bci .box{max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  @media (max-width:1000px){
+    .svc-row{grid-template-columns:50px 1fr}
+    .hero-right{display:flex;justify-content:center}
+    .medal{right:-6px;bottom:-16px}
+  }
+  @media (max-width:420px){
+    .wordmark{font-size:clamp(2.6rem,13vw,3.2rem)!important}
+    .lg-name .nm{font-size:1.8rem;white-space:normal;text-align:center}
+    .navy-bar{letter-spacing:.16em;padding:10px 14px}
+    .fld input[type=date]{min-height:46px}
+  }
+  .appt-toggle{grid-column:1/-1;display:flex;align-items:center;gap:12px;cursor:pointer;font-size:.98rem;color:var(--navy);font-weight:500;padding:6px 0}
+  .appt-toggle input{width:20px;height:20px;flex:none;accent-color:#0c1940;margin:0}
+  .appt-toggle small{color:var(--muted);font-weight:400}
+  .appt-fields{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
+  .appt-fields[hidden]{display:none}
+  @media (max-width:1000px){.appt-fields{grid-template-columns:1fr}}
